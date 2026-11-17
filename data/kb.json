@@ -1,0 +1,92 @@
+[
+  {
+    "id": "kb-001",
+    "title": "VPN Not Connecting",
+    "content": "If your VPN client is not connecting, try the following steps: 1) Ensure you have an active internet connection. 2) Restart the VPN client application. 3) Check that your VPN credentials have not expired — passwords expire every 90 days. 4) Try connecting to a different VPN server/region. 5) Temporarily disable your firewall or antivirus and retry. 6) Reinstall the VPN client if the issue persists. 7) Contact IT if multi-factor authentication prompts are not appearing. Common error codes: 'GW timeout' means the gateway is unreachable; 'Auth failed' means credentials are wrong or expired.",
+    "tags": ["vpn", "network", "remote", "connectivity"]
+  },
+  {
+    "id": "kb-002",
+    "title": "Password Reset Procedure",
+    "content": "To reset your domain password: 1) Visit the Self-Service Password Reset (SSPR) portal at https://sspr.company.internal. 2) Verify your identity using the registered email or phone number. 3) Choose a new password that is at least 12 characters long and includes uppercase, lowercase, numbers, and a special character. 4) Your new password takes effect within 15 minutes across all systems. 5) If SSPR is unavailable, call the IT helpdesk at ext. 5555. 6) Do NOT share your password with anyone, including IT staff.",
+    "tags": ["password", "account", "security", "reset", "sspr"]
+  },
+  {
+    "id": "kb-003",
+    "title": "Outlook Not Syncing / Emails Not Updating",
+    "content": "If Outlook is not syncing new emails: 1) Check your internet connection. 2) Click Send/Receive > Update Folder. 3) Check the bottom status bar in Outlook — if it says 'Disconnected' or 'Working Offline', click 'Work Online' under the Send/Receive tab. 4) Clear the Outlook cache: File > Account Settings > Data Files, then delete and re-add your account. 5) If using Outlook on mobile, remove and re-add the account in the Mail app settings. 6) Ensure your mailbox is not over quota (check File > Mailbox Settings). 7) Restart the Microsoft Exchange Autodiscover service if you have admin access.",
+    "tags": ["outlook", "email", "sync", "microsoft", "exchange"]
+  },
+  {
+    "id": "kb-004",
+    "title": "Laptop Running Slow",
+    "content": "Steps to improve a slow laptop: 1) Restart the laptop — this clears RAM and closes background processes. 2) Open Task Manager (Ctrl+Shift+Esc) and check for processes consuming high CPU or memory; close unnecessary ones. 3) Check disk space — if C: drive is below 10% free, delete temporary files using Disk Cleanup (search 'Disk Cleanup' in Start menu). 4) Disable startup programs: Task Manager > Startup tab > disable unused apps. 5) Run Windows Update and install pending updates — sometimes old drivers cause slowness. 6) Check if antivirus is running a scheduled scan; it can be temporarily paused. 7) If the issue persists for more than a week, raise an IT ticket for hardware evaluation.",
+    "tags": ["performance", "slow", "laptop", "cpu", "memory", "disk"]
+  },
+  {
+    "id": "kb-005",
+    "title": "Microsoft Teams Audio / Microphone Issues",
+    "content": "If your microphone is not working in Teams meetings: 1) In the Teams meeting, click the three-dot menu > Device Settings and ensure the correct microphone is selected. 2) Check Windows sound settings: right-click the speaker icon > Sound Settings > Input, and verify the correct device is set. 3) Ensure Teams has microphone permission: Windows Settings > Privacy > Microphone, toggle 'Allow apps to access microphone' on. 4) Restart Teams. 5) Try using a different USB port for a headset. 6) Run the Windows audio troubleshooter: Settings > Troubleshoot > Other troubleshooters > Recording Audio. 7) Update audio drivers via Device Manager.",
+    "tags": ["teams", "audio", "microphone", "meeting", "microsoft"]
+  },
+  {
+    "id": "kb-006",
+    "title": "WiFi Not Connecting or Dropping",
+    "content": "Steps to fix WiFi connectivity issues: 1) Forget the network and reconnect: Settings > Network & Internet > WiFi > Manage known networks, remove the network, then reconnect. 2) Restart your laptop's WiFi adapter: Device Manager > Network Adapters > right-click WiFi adapter > Disable, then Enable. 3) Run Windows Network Troubleshooter: Settings > Troubleshoot > Internet Connections. 4) Check if other devices are connecting to the same WiFi — if not, the issue may be the router. 5) Reset TCP/IP stack: open Command Prompt as admin and run 'netsh int ip reset' and 'netsh winsock reset', then restart. 6) If on corporate WiFi (SSID: CorpNet), ensure your device certificate is not expired.",
+    "tags": ["wifi", "wireless", "network", "internet", "connectivity"]
+  },
+  {
+    "id": "kb-007",
+    "title": "Printer Setup and Not Printing",
+    "content": "To set up or fix a network printer: 1) Ask your IT admin for the printer IP address or printer share name. 2) Add the printer: Settings > Bluetooth & Devices > Printers & Scanners > Add device. 3) If the printer doesn't appear automatically, click 'Add manually' and enter the IP address. 4) Ensure the printer is powered on and shows 'Ready' on its display panel. 5) Clear the print queue: open the printer in Devices, right-click stuck jobs and cancel them. 6) Restart the Print Spooler service: run 'services.msc', find 'Print Spooler', right-click > Restart. 7) Download the latest printer driver from the manufacturer's website if the printer shows as 'Error'.",
+    "tags": ["printer", "printing", "hardware", "driver", "setup"]
+  },
+  {
+    "id": "kb-008",
+    "title": "Software Installation Request",
+    "content": "To request installation of approved software: 1) Check the IT Software Catalog at https://software.company.internal to see if the software is pre-approved. 2) If listed, download and install it yourself using the Self-Service Portal (no ticket needed). 3) If not listed, raise a software request ticket with: software name, version, business justification, and your manager's approval. 4) License procurement and security review takes 3-5 business days. 5) You MUST NOT install unlicensed or personal software on corporate devices — this violates IT policy. 6) For urgent software needs, contact your IT Business Partner.",
+    "tags": ["software", "installation", "request", "license", "policy"]
+  },
+  {
+    "id": "kb-009",
+    "title": "Multi-Factor Authentication (MFA) Issues",
+    "content": "Troubleshooting MFA problems: 1) If the Microsoft Authenticator app is not sending push notifications, open the app and tap 'Refresh'. 2) Ensure your phone has an internet connection and notifications are enabled for the Authenticator app. 3) If you get the error 'Your account is locked', wait 15 minutes before retrying. 4) To add a new MFA device (e.g., new phone), log in from a trusted device and go to https://aka.ms/mfasetup. 5) If you have lost your phone and cannot log in, call the IT helpdesk immediately — this is treated as a security incident. 6) Never approve an MFA prompt you did not initiate — it may be an attacker.",
+    "tags": ["mfa", "authentication", "security", "authenticator", "2fa"]
+  },
+  {
+    "id": "kb-010",
+    "title": "Disk Full — C Drive Running Out of Space",
+    "content": "Steps to free up disk space on C drive: 1) Run Disk Cleanup: search 'Disk Cleanup' > select C: > check 'Temporary files', 'Recycle Bin', 'Delivery Optimization Files' > OK. 2) Run 'Storage Sense': Settings > System > Storage > turn on Storage Sense to auto-clean. 3) Move large files (videos, datasets) to OneDrive or a network share. 4) Uninstall unused programs: Settings > Apps > sort by size. 5) Clear the Windows Update cache: open Command Prompt as admin, run 'net stop wuauserv', delete C:\\Windows\\SoftwareDistribution\\Download, then run 'net start wuauserv'. 6) If the drive is below 5 GB, raise a ticket for a disk upgrade evaluation.",
+    "tags": ["disk", "storage", "space", "cleanup", "c drive", "full"]
+  },
+  {
+    "id": "kb-011",
+    "title": "BitLocker Encryption Key Recovery",
+    "content": "If BitLocker is asking for a recovery key: 1) Your BitLocker recovery key is stored in Azure Active Directory. Go to https://aka.ms/myrecoverykey and sign in with your corporate account. 2) The recovery key is a 48-digit number — enter it at the BitLocker prompt to unlock the drive. 3) After unlocking, restart and ensure the device boots normally. 4) If you cannot access the recovery key portal, call the IT helpdesk — have your employee ID ready. 5) BitLocker prompts commonly occur after a BIOS update, hardware change, or TPM reset. 6) Do NOT disable BitLocker unless directed by IT — it is a compliance requirement.",
+    "tags": ["bitlocker", "encryption", "recovery", "tpm", "security", "azure ad"]
+  },
+  {
+    "id": "kb-012",
+    "title": "Remote Desktop (RDP) Connection Issues",
+    "content": "Troubleshooting Remote Desktop connections: 1) Ensure Remote Desktop is enabled on the target machine: target PC > Settings > System > Remote Desktop > toggle On. 2) The target PC must be powered on, not sleeping. 3) Verify you are on the corporate VPN if connecting from outside the office. 4) Check the firewall on the target machine allows RDP (port 3389): Windows Defender Firewall > Allow an app > Remote Desktop. 5) Use the machine's fully qualified hostname (e.g., DESKTOP-XYZ.corp.company.com) rather than its IP address for more reliable connections. 6) If you receive 'CredSSP encryption oracle remediation' error, apply the Windows update KB4103718.",
+    "tags": ["rdp", "remote desktop", "remote access", "vpn", "connection"]
+  },
+  {
+    "id": "kb-013",
+    "title": "Phishing Email — What To Do",
+    "content": "If you receive a suspicious or phishing email: 1) Do NOT click any links or open any attachments. 2) Do NOT reply to the email or call any phone numbers listed in it. 3) Report the email immediately using the 'Report Phishing' button in Outlook (available in the toolbar). 4) If you accidentally clicked a link, disconnect your laptop from the network immediately by disabling WiFi and unplugging the Ethernet cable, then call the IT Security team at ext. 5599 — this is treated as a security incident. 5) IT Security will isolate your machine, change your credentials, and investigate. 6) Never provide your username, password, or MFA codes via email.",
+    "tags": ["phishing", "security", "email", "malware", "incident"]
+  },
+  {
+    "id": "kb-014",
+    "title": "Browser Crashing or Freezing",
+    "content": "Steps to fix a crashing browser (Chrome or Edge): 1) Close all browser tabs and restart the browser. 2) Clear cache and cookies: Chrome > Settings > Privacy > Clear Browsing Data; Edge > Settings > Privacy > Clear Browsing Data. 3) Disable browser extensions one by one to identify if one is causing the crash: browser menu > Extensions > manage. 4) Update the browser to the latest version: Help > About. 5) Reset browser settings to default if the problem persists: Chrome/Edge > Settings > Reset Settings. 6) If the browser crashes on specific corporate sites, test in another browser and raise a ticket with the URL and error message. 7) Check for malware with Windows Defender Full Scan.",
+    "tags": ["browser", "chrome", "edge", "crash", "freeze", "performance"]
+  },
+  {
+    "id": "kb-015",
+    "title": "Zoom Microphone / Camera Not Working",
+    "content": "Troubleshooting Zoom audio and video issues: 1) In the Zoom meeting, click the arrow next to the microphone icon > select the correct microphone device. 2) Click the arrow next to the camera icon > select the correct camera. 3) Check Windows privacy settings: Settings > Privacy > Microphone and Camera — ensure Zoom has permission. 4) If using an external webcam, unplug and replug it. 5) Update Zoom: click your profile picture > Check for Updates. 6) Test audio/video before a meeting: Zoom home screen > Settings > Audio/Video > Test. 7) If the camera shows a black screen, another application (e.g., Teams) may be using it exclusively — close other apps.",
+    "tags": ["zoom", "video", "camera", "microphone", "audio", "meeting"]
+  }
+]

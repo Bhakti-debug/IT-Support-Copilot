@@ -1,0 +1,24 @@
+# ── Web framework ──────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12   # needed for form parsing (FastAPI dep)
+
+# ── LangChain / LangGraph ─────────────────────────────────────────────────────
+langgraph==1.2.22
+langgraph-prebuilt==1.1.2
+langchain==1.5.0
+langchain-core==1.8.1
+langchain-google-genai==4.5.0
+langchain-community==0.4.2  # contains FAISS wrapper (FAISS vector store)
+
+# ── Vector search ─────────────────────────────────────────────────────────────
+faiss-cpu==1.10.0           # in-memory FAISS; no server needed
+
+# ── Data / config ─────────────────────────────────────────────────────────────
+pydantic>=2.0,<3.0
+python-dotenv==1.0.1
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.3.3
+pytest-asyncio==0.24.0      # async test support
+httpx==0.27.2               # async HTTP client for TestClient
