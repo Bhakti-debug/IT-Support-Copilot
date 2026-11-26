@@ -1,7 +1,7 @@
 # IT Support Copilot 🤖
 
 An async, agent-based IT helpdesk built with **FastAPI + LangGraph + Google Gemini**.  
-This is a learning and portfolio AI support service demonstrating tool calling, conversation memory, and adaptive cards with mocked enterprise integrations.
+This is an AI support service demonstrating tool calling, conversation memory, and adaptive cards with mocked enterprise integrations.
 
 ---
 
