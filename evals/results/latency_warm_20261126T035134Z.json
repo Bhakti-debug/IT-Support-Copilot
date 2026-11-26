@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-11-26T03:48:01.869295+00:00",
+    "git_commit": "ce3c8b4"
+  },
+  "target_url": "https://it-support-copilot-739446116871.asia-south1.run.app",
+  "mode": "warm",
+  "warmup": {
+    "status_code": 200,
+    "latency_sec": 15.012,
+    "error": null
+  },
+  "summary": {
+    "total_requests": 30,
+    "success_count": 30,
+    "error_count": 0,
+    "ok_only_stats_sec": {
+      "min": 2.32,
+      "p50": 3.766,
+      "p95": 24.81,
+      "max": 39.622,
+      "mean": 6.585
+    },
+    "all_requests_stats_sec": {
+      "min": 2.32,
+      "p50": 3.766,
+      "p95": 24.81,
+      "max": 39.622
+    }
+  },
+  "trials": [
+    {
+      "status_code": 200,
+      "latency_sec": 5.57,
+      "error": null,
+      "trial": 1
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.609,
+      "error": null,
+      "trial": 2
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.963,
+      "error": null,
+      "trial": 3
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 4.981,
+      "error": null,
+      "trial": 4
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.82,
+      "error": null,
+      "trial": 5
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.54,
+      "error": null,
+      "trial": 6
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 4.683,
+      "error": null,
+      "trial": 7
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 8.063,
+      "error": null,
+      "trial": 8
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.929,
+      "error": null,
+      "trial": 9
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.837,
+      "error": null,
+      "trial": 10
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.659,
+      "error": null,
+      "trial": 11
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.32,
+      "error": null,
+      "trial": 12
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.972,
+      "error": null,
+      "trial": 13
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.439,
+      "error": null,
+      "trial": 14
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.604,
+      "error": null,
+      "trial": 15
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 36.856,
+      "error": null,
+      "trial": 16
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.16,
+      "error": null,
+      "trial": 17
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 2.836,
+      "error": null,
+      "trial": 18
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.448,
+      "error": null,
+      "trial": 19
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 6.539,
+      "error": null,
+      "trial": 20
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.928,
+      "error": null,
+      "trial": 21
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.107,
+      "error": null,
+      "trial": 22
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 5.867,
+      "error": null,
+      "trial": 23
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 3.164,
+      "error": null,
+      "trial": 24
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 39.622,
+      "error": null,
+      "trial": 25
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 5.841,
+      "error": null,
+      "trial": 26
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 4.527,
+      "error": null,
+      "trial": 27
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 4.384,
+      "error": null,
+      "trial": 28
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 10.088,
+      "error": null,
+      "trial": 29
+    },
+    {
+      "status_code": 200,
+      "latency_sec": 8.183,
+      "error": null,
+      "trial": 30
+    }
+  ]
+}

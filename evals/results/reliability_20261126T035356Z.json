@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-11-26T03:52:54.599192+00:00",
+    "git_commit": "ce3c8b4"
+  },
+  "target_url": "https://it-support-copilot-739446116871.asia-south1.run.app",
+  "stopped_early_due_to_errors": true,
+  "bursts": [
+    {
+      "concurrency": 5,
+      "total_requests": 5,
+      "success_count": 5,
+      "error_count": 0,
+      "success_rate_pct": 100.0,
+      "status_code_counts": {
+        "200": 5
+      },
+      "min_latency_sec": 4.044,
+      "max_latency_sec": 8.704,
+      "requests": [
+        {
+          "request_index": 1,
+          "status_code": 200,
+          "latency_sec": 4.044,
+          "error_body": null
+        },
+        {
+          "request_index": 2,
+          "status_code": 200,
+          "latency_sec": 6.174,
+          "error_body": null
+        },
+        {
+          "request_index": 3,
+          "status_code": 200,
+          "latency_sec": 4.713,
+          "error_body": null
+        },
+        {
+          "request_index": 4,
+          "status_code": 200,
+          "latency_sec": 8.704,
+          "error_body": null
+        },
+        {
+          "request_index": 5,
+          "status_code": 200,
+          "latency_sec": 7.651,
+          "error_body": null
+        }
+      ]
+    },
+    {
+      "concurrency": 10,
+      "total_requests": 10,
+      "success_count": 5,
+      "error_count": 5,
+      "success_rate_pct": 50.0,
+      "status_code_counts": {
+        "500": 5,
+        "200": 5
+      },
+      "min_latency_sec": 17.074,
+      "max_latency_sec": 52.911,
+      "requests": [
+        {
+          "request_index": 1,
+          "status_code": 500,
+          "latency_sec": 37.566,
+          "error_body": {
+            "detail": "The AI agent encountered an error. Please try again."
+          }
+        },
+        {
+          "request_index": 2,
+          "status_code": 500,
+          "latency_sec": 36.582,
+          "error_body": {
+            "detail": "The AI agent encountered an error. Please try again."
+          }
+        },
+        {
+          "request_index": 3,
+          "status_code": 500,
+          "latency_sec": 35.228,
+          "error_body": {
+            "detail": "The AI agent encountered an error. Please try again."
+          }
+        },
+        {
+          "request_index": 4,
+          "status_code": 500,
+          "latency_sec": 38.487,
+          "error_body": {
+            "detail": "The AI agent encountered an error. Please try again."
+          }
+        },
+        {
+          "request_index": 5,
+          "status_code": 200,
+          "latency_sec": 48.588,
+          "error_body": null
+        },
+        {
+          "request_index": 6,
+          "status_code": 200,
+          "latency_sec": 17.074,
+          "error_body": null
+        },
+        {
+          "request_index": 7,
+          "status_code": 200,
+          "latency_sec": 35.231,
+          "error_body": null
+        },
+        {
+          "request_index": 8,
+          "status_code": 500,
+          "latency_sec": 36.058,
+          "error_body": {
+            "detail": "The AI agent encountered an error. Please try again."
+          }
+        },
+        {
+          "request_index": 9,
+          "status_code": 200,
+          "latency_sec": 44.883,
+          "error_body": null
+        },
+        {
+          "request_index": 10,
+          "status_code": 200,
+          "latency_sec": 52.911,
+          "error_body": null
+        }
+      ]
+    }
+  ]
+}

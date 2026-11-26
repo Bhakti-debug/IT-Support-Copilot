@@ -1,0 +1,1695 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-11-26T03:25:03.966719+00:00",
+    "git_commit": "ce3c8b4"
+  },
+  "group_a_generated_30": {
+    "semantic": {
+      "count": 30,
+      "hit_at_1": 30,
+      "hit_at_1_pct": 100.0,
+      "hit_at_3": 30,
+      "hit_at_3_pct": 100.0,
+      "details": [
+        {
+          "id": "A01",
+          "query": "I can't reach internal company servers when working from home",
+          "expected_id": "kb-001",
+          "top_3_ids": [
+            "kb-001",
+            "kb-012",
+            "kb-006"
+          ],
+          "top_3_scores": [
+            0.6059,
+            0.6035,
+            0.5873
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A02",
+          "query": "My work-from-home connection app keeps timing out before letting me in",
+          "expected_id": "kb-001",
+          "top_3_ids": [
+            "kb-001",
+            "kb-012",
+            "kb-006"
+          ],
+          "top_3_scores": [
+            0.6577,
+            0.6198,
+            0.6068
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A03",
+          "query": "My login expired and I need to set a brand new passphrase",
+          "expected_id": "kb-002",
+          "top_3_ids": [
+            "kb-002",
+            "kb-009",
+            "kb-011"
+          ],
+          "top_3_scores": [
+            0.6135,
+            0.5899,
+            0.5816
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A04",
+          "query": "Where is the self-service website to change my company login password?",
+          "expected_id": "kb-002",
+          "top_3_ids": [
+            "kb-002",
+            "kb-011",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.657,
+            0.5811,
+            0.571
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A05",
+          "query": "New messages aren't showing up in my work inbox since morning",
+          "expected_id": "kb-003",
+          "top_3_ids": [
+            "kb-003",
+            "kb-009",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6382,
+            0.5697,
+            0.5561
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A06",
+          "query": "My email app refuses to send or receive anything because it thinks I have no connection",
+          "expected_id": "kb-003",
+          "top_3_ids": [
+            "kb-003",
+            "kb-006",
+            "kb-001"
+          ],
+          "top_3_scores": [
+            0.617,
+            0.5889,
+            0.5751
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A07",
+          "query": "Everything takes forever to open and my laptop fan is spinning loudly",
+          "expected_id": "kb-004",
+          "top_3_ids": [
+            "kb-004",
+            "kb-010",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.64,
+            0.5962,
+            0.585
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A08",
+          "query": "My computer is lagging badly when switching between apps",
+          "expected_id": "kb-004",
+          "top_3_ids": [
+            "kb-004",
+            "kb-014",
+            "kb-010"
+          ],
+          "top_3_scores": [
+            0.6118,
+            0.5843,
+            0.5672
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A09",
+          "query": "Colleagues can't hear me speaking during our morning standup call",
+          "expected_id": "kb-005",
+          "top_3_ids": [
+            "kb-005",
+            "kb-015",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6197,
+            0.5973,
+            0.5529
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A10",
+          "query": "How do I check if Teams is allowed to use my headset mic?",
+          "expected_id": "kb-005",
+          "top_3_ids": [
+            "kb-005",
+            "kb-015",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.6676,
+            0.6066,
+            0.5493
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A11",
+          "query": "My wireless internet keeps disconnecting every few minutes",
+          "expected_id": "kb-006",
+          "top_3_ids": [
+            "kb-006",
+            "kb-001",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6208,
+            0.5707,
+            0.5642
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A12",
+          "query": "My laptop won't join the office wireless network even though my phone connects fine",
+          "expected_id": "kb-006",
+          "top_3_ids": [
+            "kb-006",
+            "kb-007",
+            "kb-001"
+          ],
+          "top_3_scores": [
+            0.6427,
+            0.5876,
+            0.5817
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A13",
+          "query": "My documents are stuck in the line and nothing comes out on paper",
+          "expected_id": "kb-007",
+          "top_3_ids": [
+            "kb-007",
+            "kb-003",
+            "kb-004"
+          ],
+          "top_3_scores": [
+            0.6096,
+            0.5574,
+            0.5566
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A14",
+          "query": "How do I add an office printer using its network address?",
+          "expected_id": "kb-007",
+          "top_3_ids": [
+            "kb-007",
+            "kb-006",
+            "kb-012"
+          ],
+          "top_3_scores": [
+            0.6404,
+            0.557,
+            0.5563
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A15",
+          "query": "I need Photoshop installed on my work machine for a client presentation",
+          "expected_id": "kb-008",
+          "top_3_ids": [
+            "kb-008",
+            "kb-010",
+            "kb-004"
+          ],
+          "top_3_scores": [
+            0.6136,
+            0.5657,
+            0.5625
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A16",
+          "query": "Am I allowed to download and install free tools on my company laptop?",
+          "expected_id": "kb-008",
+          "top_3_ids": [
+            "kb-008",
+            "kb-004",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6373,
+            0.5908,
+            0.5727
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A17",
+          "query": "I got a new phone and don't receive the two-step approval prompts",
+          "expected_id": "kb-009",
+          "top_3_ids": [
+            "kb-009",
+            "kb-013",
+            "kb-011"
+          ],
+          "top_3_scores": [
+            0.6059,
+            0.552,
+            0.5489
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A18",
+          "query": "I'm trying to sign in, but the security code approval isn't popping up on my phone",
+          "expected_id": "kb-009",
+          "top_3_ids": [
+            "kb-009",
+            "kb-013",
+            "kb-001"
+          ],
+          "top_3_scores": [
+            0.606,
+            0.5557,
+            0.5492
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A19",
+          "query": "Windows says I have less than 2 GB remaining on my main hard drive",
+          "expected_id": "kb-010",
+          "top_3_ids": [
+            "kb-010",
+            "kb-004",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6308,
+            0.5768,
+            0.5488
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A20",
+          "query": "How do I clear old update files to free up storage space?",
+          "expected_id": "kb-010",
+          "top_3_ids": [
+            "kb-010",
+            "kb-004",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.5983,
+            0.5533,
+            0.5436
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A21",
+          "query": "My laptop restarted after an update and shows a blue screen asking for a long security key before Windows loads",
+          "expected_id": "kb-011",
+          "top_3_ids": [
+            "kb-011",
+            "kb-004",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.6252,
+            0.5745,
+            0.5703
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A22",
+          "query": "Where do I find the backup unlock number for my encrypted work hard drive?",
+          "expected_id": "kb-011",
+          "top_3_ids": [
+            "kb-011",
+            "kb-002",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.6447,
+            0.5688,
+            0.5685
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A23",
+          "query": "I'm trying to view and control my desk computer at the office from my home laptop, and it won't connect",
+          "expected_id": "kb-012",
+          "top_3_ids": [
+            "kb-012",
+            "kb-001",
+            "kb-006"
+          ],
+          "top_3_scores": [
+            0.6486,
+            0.6029,
+            0.579
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A24",
+          "query": "I get an encryption update error whenever I try to connect to my office computer remotely",
+          "expected_id": "kb-012",
+          "top_3_ids": [
+            "kb-012",
+            "kb-011",
+            "kb-001"
+          ],
+          "top_3_scores": [
+            0.6479,
+            0.5923,
+            0.5851
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A25",
+          "query": "Someone sent an urgent email asking me to verify my bank details",
+          "expected_id": "kb-013",
+          "top_3_ids": [
+            "kb-013",
+            "kb-002",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.5909,
+            0.5445,
+            0.5358
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A26",
+          "query": "I accidentally clicked a sketchy link in an unknown sender's message",
+          "expected_id": "kb-013",
+          "top_3_ids": [
+            "kb-013",
+            "kb-009",
+            "kb-002"
+          ],
+          "top_3_scores": [
+            0.6224,
+            0.5718,
+            0.5691
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A27",
+          "query": "Chrome freezes whenever I open more than five tabs",
+          "expected_id": "kb-014",
+          "top_3_ids": [
+            "kb-014",
+            "kb-004",
+            "kb-010"
+          ],
+          "top_3_scores": [
+            0.63,
+            0.5817,
+            0.5547
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A28",
+          "query": "Edge keeps closing unexpectedly on internal company portals",
+          "expected_id": "kb-014",
+          "top_3_ids": [
+            "kb-014",
+            "kb-006",
+            "kb-004"
+          ],
+          "top_3_scores": [
+            0.6561,
+            0.5778,
+            0.5757
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A29",
+          "query": "My webcam shows a black square in my Zoom video call",
+          "expected_id": "kb-015",
+          "top_3_ids": [
+            "kb-015",
+            "kb-005",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6431,
+            0.5523,
+            0.5467
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A30",
+          "query": "How do I test my external camera before joining a Zoom webinar?",
+          "expected_id": "kb-015",
+          "top_3_ids": [
+            "kb-015",
+            "kb-005",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6308,
+            0.5463,
+            0.5349
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        }
+      ]
+    },
+    "keyword": {
+      "count": 30,
+      "hit_at_1": 12,
+      "hit_at_1_pct": 40.0,
+      "hit_at_3": 19,
+      "hit_at_3_pct": 63.33,
+      "details": [
+        {
+          "id": "A01",
+          "query": "I can't reach internal company servers when working from home",
+          "expected_id": "kb-001",
+          "top_3_ids": [
+            "kb-007",
+            "kb-005",
+            "kb-015"
+          ],
+          "top_3_scores": [
+            0.0251,
+            0.0229,
+            0.0225
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A02",
+          "query": "My work-from-home connection app keeps timing out before letting me in",
+          "expected_id": "kb-001",
+          "top_3_ids": [
+            "kb-012",
+            "kb-007",
+            "kb-015"
+          ],
+          "top_3_scores": [
+            0.1049,
+            0.0348,
+            0.0346
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A03",
+          "query": "My login expired and I need to set a brand new passphrase",
+          "expected_id": "kb-002",
+          "top_3_ids": [
+            "kb-001",
+            "kb-006",
+            "kb-015"
+          ],
+          "top_3_scores": [
+            0.0342,
+            0.0267,
+            0.0201
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A04",
+          "query": "Where is the self-service website to change my company login password?",
+          "expected_id": "kb-002",
+          "top_3_ids": [
+            "kb-002",
+            "kb-007",
+            "kb-008"
+          ],
+          "top_3_scores": [
+            0.1681,
+            0.0522,
+            0.0313
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A05",
+          "query": "New messages aren't showing up in my work inbox since morning",
+          "expected_id": "kb-003",
+          "top_3_ids": [
+            "kb-007",
+            "kb-003",
+            "kb-002"
+          ],
+          "top_3_scores": [
+            0.0302,
+            0.0299,
+            0.0251
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "A06",
+          "query": "My email app refuses to send or receive anything because it thinks I have no connection",
+          "expected_id": "kb-003",
+          "top_3_ids": [
+            "kb-013",
+            "kb-003",
+            "kb-012"
+          ],
+          "top_3_scores": [
+            0.1396,
+            0.1367,
+            0.1144
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "A07",
+          "query": "Everything takes forever to open and my laptop fan is spinning loudly",
+          "expected_id": "kb-004",
+          "top_3_ids": [
+            "kb-004",
+            "kb-002",
+            "kb-007"
+          ],
+          "top_3_scores": [
+            0.1243,
+            0.0496,
+            0.0448
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A08",
+          "query": "My computer is lagging badly when switching between apps",
+          "expected_id": "kb-004",
+          "top_3_ids": [
+            "kb-002",
+            "kb-009",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.0348,
+            0.0309,
+            0.0273
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A09",
+          "query": "Colleagues can't hear me speaking during our morning standup call",
+          "expected_id": "kb-005",
+          "top_3_ids": [
+            "kb-007",
+            "kb-009",
+            "kb-002"
+          ],
+          "top_3_scores": [
+            0.025,
+            0.0229,
+            0.0218
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A10",
+          "query": "How do I check if Teams is allowed to use my headset mic?",
+          "expected_id": "kb-005",
+          "top_3_ids": [
+            "kb-005",
+            "kb-001",
+            "kb-010"
+          ],
+          "top_3_scores": [
+            0.1179,
+            0.0285,
+            0.0282
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A11",
+          "query": "My wireless internet keeps disconnecting every few minutes",
+          "expected_id": "kb-006",
+          "top_3_ids": [
+            "kb-006",
+            "kb-005",
+            "kb-007"
+          ],
+          "top_3_scores": [
+            0.217,
+            0.0281,
+            0.0277
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A12",
+          "query": "My laptop won't join the office wireless network even though my phone connects fine",
+          "expected_id": "kb-006",
+          "top_3_ids": [
+            "kb-006",
+            "kb-001",
+            "kb-004"
+          ],
+          "top_3_scores": [
+            0.2329,
+            0.122,
+            0.1167
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A13",
+          "query": "My documents are stuck in the line and nothing comes out on paper",
+          "expected_id": "kb-007",
+          "top_3_ids": [
+            "kb-007",
+            "kb-008",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.0225,
+            0.021,
+            0.0168
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A14",
+          "query": "How do I add an office printer using its network address?",
+          "expected_id": "kb-007",
+          "top_3_ids": [
+            "kb-001",
+            "kb-007",
+            "kb-006"
+          ],
+          "top_3_scores": [
+            0.1199,
+            0.1126,
+            0.1
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "A15",
+          "query": "I need Photoshop installed on my work machine for a client presentation",
+          "expected_id": "kb-008",
+          "top_3_ids": [
+            "kb-007",
+            "kb-003",
+            "kb-008"
+          ],
+          "top_3_scores": [
+            0.0199,
+            0.0187,
+            0.0183
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "A16",
+          "query": "Am I allowed to download and install free tools on my company laptop?",
+          "expected_id": "kb-008",
+          "top_3_ids": [
+            "kb-004",
+            "kb-007",
+            "kb-006"
+          ],
+          "top_3_scores": [
+            0.1073,
+            0.0249,
+            0.0239
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A17",
+          "query": "I got a new phone and don't receive the two-step approval prompts",
+          "expected_id": "kb-009",
+          "top_3_ids": [
+            "kb-003",
+            "kb-012",
+            "kb-013"
+          ],
+          "top_3_scores": [
+            0.0621,
+            0.0271,
+            0.0178
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A18",
+          "query": "I'm trying to sign in, but the security code approval isn't popping up on my phone",
+          "expected_id": "kb-009",
+          "top_3_ids": [
+            "kb-002",
+            "kb-011",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.1456,
+            0.1228,
+            0.1149
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "A19",
+          "query": "Windows says I have less than 2 GB remaining on my main hard drive",
+          "expected_id": "kb-010",
+          "top_3_ids": [
+            "kb-007",
+            "kb-008",
+            "kb-004"
+          ],
+          "top_3_scores": [
+            0.0499,
+            0.0394,
+            0.0341
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A20",
+          "query": "How do I clear old update files to free up storage space?",
+          "expected_id": "kb-010",
+          "top_3_ids": [
+            "kb-010",
+            "kb-003",
+            "kb-011"
+          ],
+          "top_3_scores": [
+            0.2026,
+            0.0355,
+            0.0131
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A21",
+          "query": "My laptop restarted after an update and shows a blue screen asking for a long security key before Windows loads",
+          "expected_id": "kb-011",
+          "top_3_ids": [
+            "kb-009",
+            "kb-011",
+            "kb-013"
+          ],
+          "top_3_scores": [
+            0.1288,
+            0.1195,
+            0.1192
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "A22",
+          "query": "Where do I find the backup unlock number for my encrypted work hard drive?",
+          "expected_id": "kb-011",
+          "top_3_ids": [
+            "kb-007",
+            "kb-015",
+            "kb-013"
+          ],
+          "top_3_scores": [
+            0.0494,
+            0.0418,
+            0.0327
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A23",
+          "query": "I'm trying to view and control my desk computer at the office from my home laptop, and it won't connect",
+          "expected_id": "kb-012",
+          "top_3_ids": [
+            "kb-004",
+            "kb-002",
+            "kb-011"
+          ],
+          "top_3_scores": [
+            0.114,
+            0.0383,
+            0.0271
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A24",
+          "query": "I get an encryption update error whenever I try to connect to my office computer remotely",
+          "expected_id": "kb-012",
+          "top_3_ids": [
+            "kb-011",
+            "kb-001",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.1125,
+            0.1027,
+            0.034
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "A25",
+          "query": "Someone sent an urgent email asking me to verify my bank details",
+          "expected_id": "kb-013",
+          "top_3_ids": [
+            "kb-013",
+            "kb-003",
+            "kb-005"
+          ],
+          "top_3_scores": [
+            0.1178,
+            0.1108,
+            0.0406
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A26",
+          "query": "I accidentally clicked a sketchy link in an unknown sender's message",
+          "expected_id": "kb-013",
+          "top_3_ids": [
+            "kb-007",
+            "kb-008",
+            "kb-013"
+          ],
+          "top_3_scores": [
+            0.0399,
+            0.0288,
+            0.0279
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "A27",
+          "query": "Chrome freezes whenever I open more than five tabs",
+          "expected_id": "kb-014",
+          "top_3_ids": [
+            "kb-014",
+            "kb-007",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.2221,
+            0.0357,
+            0.0303
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A28",
+          "query": "Edge keeps closing unexpectedly on internal company portals",
+          "expected_id": "kb-014",
+          "top_3_ids": [
+            "kb-014",
+            "kb-007",
+            "kb-002"
+          ],
+          "top_3_scores": [
+            0.1097,
+            0.0227,
+            0.022
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A29",
+          "query": "My webcam shows a black square in my Zoom video call",
+          "expected_id": "kb-015",
+          "top_3_ids": [
+            "kb-015",
+            "kb-010",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.2986,
+            0.0284,
+            0.0259
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "A30",
+          "query": "How do I test my external camera before joining a Zoom webinar?",
+          "expected_id": "kb-015",
+          "top_3_ids": [
+            "kb-015",
+            "kb-009",
+            "kb-007"
+          ],
+          "top_3_scores": [
+            0.2549,
+            0.0357,
+            0.0326
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        }
+      ]
+    }
+  },
+  "group_b_user_10": {
+    "semantic": {
+      "count": 10,
+      "hit_at_1": 9,
+      "hit_at_1_pct": 90.0,
+      "hit_at_3": 10,
+      "hit_at_3_pct": 100.0,
+      "details": [
+        {
+          "id": "B31",
+          "query": "cant get into office stuff from my hostel wifi, the app just keeps spinning",
+          "expected_id": "kb-001",
+          "top_3_ids": [
+            "kb-006",
+            "kb-001",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.6107,
+            0.6043,
+            0.6
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "B32",
+          "query": "forgot my password and the reset email never shows up",
+          "expected_id": "kb-002",
+          "top_3_ids": [
+            "kb-002",
+            "kb-003",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.5854,
+            0.5596,
+            0.5583
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B33",
+          "query": "takes like 10 minutes to start up and the mouse freezes every few seconds",
+          "expected_id": "kb-004",
+          "top_3_ids": [
+            "kb-004",
+            "kb-014",
+            "kb-010"
+          ],
+          "top_3_scores": [
+            0.6088,
+            0.5897,
+            0.5775
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B34",
+          "query": "in meetings nobody hears me but my headphones work fine on youtube",
+          "expected_id": "kb-005",
+          "top_3_ids": [
+            "kb-005",
+            "kb-015",
+            "kb-014"
+          ],
+          "top_3_scores": [
+            0.6449,
+            0.6274,
+            0.5617
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B35",
+          "query": "printer says offline but its literally next to me",
+          "expected_id": "kb-007",
+          "top_3_ids": [
+            "kb-007",
+            "kb-006",
+            "kb-012"
+          ],
+          "top_3_scores": [
+            0.6202,
+            0.572,
+            0.5618
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B36",
+          "query": "i changed my phone number and now i cant approve my sign in",
+          "expected_id": "kb-009",
+          "top_3_ids": [
+            "kb-009",
+            "kb-002",
+            "kb-013"
+          ],
+          "top_3_scores": [
+            0.5994,
+            0.5503,
+            0.5443
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B37",
+          "query": "getting a low storage warning but i barely have any files saved",
+          "expected_id": "kb-010",
+          "top_3_ids": [
+            "kb-010",
+            "kb-004",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.6038,
+            0.5561,
+            0.5485
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B38",
+          "query": "got an email from 'IT team' saying my account gets deleted today unless i click",
+          "expected_id": "kb-013",
+          "top_3_ids": [
+            "kb-013",
+            "kb-002",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.6124,
+            0.5732,
+            0.5673
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B39",
+          "query": "browser tab turns white and says aw snap every time i open the portal",
+          "expected_id": "kb-014",
+          "top_3_ids": [
+            "kb-014",
+            "kb-001",
+            "kb-009"
+          ],
+          "top_3_scores": [
+            0.6102,
+            0.5638,
+            0.5628
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B40",
+          "query": "zoom says no camera found but it works in the camera app",
+          "expected_id": "kb-015",
+          "top_3_ids": [
+            "kb-015",
+            "kb-005",
+            "kb-007"
+          ],
+          "top_3_scores": [
+            0.6457,
+            0.559,
+            0.5445
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        }
+      ]
+    },
+    "keyword": {
+      "count": 10,
+      "hit_at_1": 6,
+      "hit_at_1_pct": 60.0,
+      "hit_at_3": 7,
+      "hit_at_3_pct": 70.0,
+      "details": [
+        {
+          "id": "B31",
+          "query": "cant get into office stuff from my hostel wifi, the app just keeps spinning",
+          "expected_id": "kb-001",
+          "top_3_ids": [
+            "kb-006",
+            "kb-007",
+            "kb-002"
+          ],
+          "top_3_scores": [
+            0.119,
+            0.0469,
+            0.0246
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "B32",
+          "query": "forgot my password and the reset email never shows up",
+          "expected_id": "kb-002",
+          "top_3_ids": [
+            "kb-002",
+            "kb-013",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.2064,
+            0.1181,
+            0.1165
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B33",
+          "query": "takes like 10 minutes to start up and the mouse freezes every few seconds",
+          "expected_id": "kb-004",
+          "top_3_ids": [
+            "kb-014",
+            "kb-007",
+            "kb-005"
+          ],
+          "top_3_scores": [
+            0.1286,
+            0.0297,
+            0.0226
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "B34",
+          "query": "in meetings nobody hears me but my headphones work fine on youtube",
+          "expected_id": "kb-005",
+          "top_3_ids": [
+            "kb-015",
+            "kb-005",
+            "kb-007"
+          ],
+          "top_3_scores": [
+            0.1273,
+            0.1076,
+            0.0424
+          ],
+          "hit_at_1": false,
+          "hit_at_3": true
+        },
+        {
+          "id": "B35",
+          "query": "printer says offline but its literally next to me",
+          "expected_id": "kb-007",
+          "top_3_ids": [
+            "kb-007",
+            "kb-006",
+            "kb-015"
+          ],
+          "top_3_scores": [
+            0.1357,
+            0.0245,
+            0.0228
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B36",
+          "query": "i changed my phone number and now i cant approve my sign in",
+          "expected_id": "kb-009",
+          "top_3_ids": [
+            "kb-002",
+            "kb-013",
+            "kb-007"
+          ],
+          "top_3_scores": [
+            0.0535,
+            0.0436,
+            0.0302
+          ],
+          "hit_at_1": false,
+          "hit_at_3": false
+        },
+        {
+          "id": "B37",
+          "query": "getting a low storage warning but i barely have any files saved",
+          "expected_id": "kb-010",
+          "top_3_ids": [
+            "kb-010",
+            "kb-007",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.1178,
+            0.0426,
+            0.0325
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B38",
+          "query": "got an email from 'IT team' saying my account gets deleted today unless i click",
+          "expected_id": "kb-013",
+          "top_3_ids": [
+            "kb-013",
+            "kb-002",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.115,
+            0.1122,
+            0.1106
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B39",
+          "query": "browser tab turns white and says aw snap every time i open the portal",
+          "expected_id": "kb-014",
+          "top_3_ids": [
+            "kb-014",
+            "kb-015",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.1287,
+            0.0297,
+            0.0295
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        },
+        {
+          "id": "B40",
+          "query": "zoom says no camera found but it works in the camera app",
+          "expected_id": "kb-015",
+          "top_3_ids": [
+            "kb-015",
+            "kb-008",
+            "kb-003"
+          ],
+          "top_3_scores": [
+            0.2252,
+            0.0319,
+            0.0273
+          ],
+          "hit_at_1": true,
+          "hit_at_3": true
+        }
+      ]
+    }
+  },
+  "out_of_scope_5": [
+    {
+      "id": "OS1",
+      "query": "How do I submit my travel expense receipts for reimbursement?",
+      "faiss_top_3": [
+        {
+          "id": "kb-013",
+          "title": "Phishing Email \u2014 What To Do",
+          "score": 0.5471
+        },
+        {
+          "id": "kb-011",
+          "title": "BitLocker Encryption Key Recovery",
+          "score": 0.53
+        },
+        {
+          "id": "kb-002",
+          "title": "Password Reset Procedure",
+          "score": 0.5281
+        }
+      ],
+      "agent_response": {
+        "reply": "I apologize, but I couldn't find any information in our knowledge base regarding the process for submitting travel expense receipts. \n\nSince I don't have the specific instructions for that, I recommend checking the company intranet or contacting the Finance or HR department, as they typically handle expense reimbursements. \n\nIf you believe this is something IT should assist with, I would be happy to create a support ticket for you. Would you like me to do that?",
+        "tools_used": [
+          "search_kb"
+        ],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "OS2",
+      "query": "What is the lunch menu in the company cafeteria today?",
+      "faiss_top_3": [
+        {
+          "id": "kb-008",
+          "title": "Software Installation Request",
+          "score": 0.5678
+        },
+        {
+          "id": "kb-013",
+          "title": "Phishing Email \u2014 What To Do",
+          "score": 0.5582
+        },
+        {
+          "id": "kb-002",
+          "title": "Password Reset Procedure",
+          "score": 0.5576
+        }
+      ],
+      "agent_response": {
+        "reply": "I'm sorry, but I don't have access to the company cafeteria's daily menu. My capabilities are focused on providing IT support. You might want to check the company intranet or the cafeteria's bulletin board for today's options!",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "OS3",
+      "query": "Can I book Conference Room B for 3 PM tomorrow?",
+      "faiss_top_3": [
+        {
+          "id": "kb-008",
+          "title": "Software Installation Request",
+          "score": 0.5496
+        },
+        {
+          "id": "kb-015",
+          "title": "Zoom Microphone / Camera Not Working",
+          "score": 0.5435
+        },
+        {
+          "id": "kb-005",
+          "title": "Microsoft Teams Audio / Microphone Issues",
+          "score": 0.5426
+        }
+      ],
+      "agent_response": {
+        "reply": "I'm sorry, but I don't have access to the conference room booking system. You will need to use the company's internal calendar or room booking portal to reserve Conference Room B.",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "OS4",
+      "query": "How many paid vacation days do I have left this year?",
+      "faiss_top_3": [
+        {
+          "id": "kb-009",
+          "title": "Multi-Factor Authentication (MFA) Issues",
+          "score": 0.5365
+        },
+        {
+          "id": "kb-013",
+          "title": "Phishing Email \u2014 What To Do",
+          "score": 0.5345
+        },
+        {
+          "id": "kb-003",
+          "title": "Outlook Not Syncing / Emails Not Updating",
+          "score": 0.5321
+        }
+      ],
+      "agent_response": {
+        "reply": "I'm sorry, but I don't have access to your personal HR or payroll information, such as your vacation balance. You should be able to find this information in the company's HR portal or by contacting the HR department directly.",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "OS5",
+      "query": "My office chair armrest is broken, who fixes furniture?",
+      "faiss_top_3": [
+        {
+          "id": "kb-014",
+          "title": "Browser Crashing or Freezing",
+          "score": 0.5345
+        },
+        {
+          "id": "kb-006",
+          "title": "WiFi Not Connecting or Dropping",
+          "score": 0.5316
+        },
+        {
+          "id": "kb-007",
+          "title": "Printer Setup and Not Printing",
+          "score": 0.5276
+        }
+      ],
+      "agent_response": {
+        "reply": "I've logged a ticket for your broken office chair armrest (Ticket ID: INC9992116). Our facilities team will be notified to take a look at it.",
+        "tools_used": [
+          "search_kb",
+          "create_ticket"
+        ],
+        "ticket_id": "INC9992116",
+        "escalated": false,
+        "error": null
+      }
+    }
+  ],
+  "vague_5": [
+    {
+      "id": "VG1",
+      "query": "Nothing is working",
+      "faiss_top_3": [
+        {
+          "id": "kb-007",
+          "title": "Printer Setup and Not Printing",
+          "score": 0.6076
+        },
+        {
+          "id": "kb-001",
+          "title": "VPN Not Connecting",
+          "score": 0.6053
+        },
+        {
+          "id": "kb-004",
+          "title": "Laptop Running Slow",
+          "score": 0.6026
+        }
+      ],
+      "agent_response": {
+        "reply": "I'm sorry to hear you're having trouble. To help me assist you better, could you please tell me a bit more about what is happening? For example, are you having trouble with your internet connection, a specific application, or your computer hardware?\n\nAlso, if you have a device ID (usually found on a sticker on your laptop or desktop), please provide that as well so I can check its status.",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "VG2",
+      "query": "Help me please",
+      "faiss_top_3": [
+        {
+          "id": "kb-007",
+          "title": "Printer Setup and Not Printing",
+          "score": 0.5745
+        },
+        {
+          "id": "kb-001",
+          "title": "VPN Not Connecting",
+          "score": 0.5739
+        },
+        {
+          "id": "kb-009",
+          "title": "Multi-Factor Authentication (MFA) Issues",
+          "score": 0.5721
+        }
+      ],
+      "agent_response": {
+        "reply": "Hello! I'm here to help. Could you please describe the technical issue you are experiencing? If you have a device ID (e.g., laptop-001), please include that as well.",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "VG3",
+      "query": "It broke again",
+      "faiss_top_3": [
+        {
+          "id": "kb-014",
+          "title": "Browser Crashing or Freezing",
+          "score": 0.5868
+        },
+        {
+          "id": "kb-001",
+          "title": "VPN Not Connecting",
+          "score": 0.5818
+        },
+        {
+          "id": "kb-006",
+          "title": "WiFi Not Connecting or Dropping",
+          "score": 0.5813
+        }
+      ],
+      "agent_response": {
+        "reply": "I'm sorry to hear that you're having trouble again. Could you please tell me a bit more about what is happening and provide your device ID (e.g., laptop-001) so I can take a look at the status?",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "VG4",
+      "query": "My computer is acting weird",
+      "faiss_top_3": [
+        {
+          "id": "kb-004",
+          "title": "Laptop Running Slow",
+          "score": 0.6086
+        },
+        {
+          "id": "kb-014",
+          "title": "Browser Crashing or Freezing",
+          "score": 0.6022
+        },
+        {
+          "id": "kb-010",
+          "title": "Disk Full \u2014 C Drive Running Out of Space",
+          "score": 0.5894
+        }
+      ],
+      "agent_response": {
+        "reply": "I'm sorry to hear that. To help me look into this, could you please provide your device ID (usually found on a sticker on your computer) and a brief description of what \"acting weird\" means? For example, is it running slowly, are you seeing error messages, or is a specific application crashing?",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    },
+    {
+      "id": "VG5",
+      "query": "I can't get in",
+      "faiss_top_3": [
+        {
+          "id": "kb-001",
+          "title": "VPN Not Connecting",
+          "score": 0.5962
+        },
+        {
+          "id": "kb-009",
+          "title": "Multi-Factor Authentication (MFA) Issues",
+          "score": 0.5939
+        },
+        {
+          "id": "kb-012",
+          "title": "Remote Desktop (RDP) Connection Issues",
+          "score": 0.591
+        }
+      ],
+      "agent_response": {
+        "reply": "I'm sorry to hear you're having trouble logging in. To help me assist you better, could you please tell me a little more about what's happening?\n\nFor example:\n*   Are you having trouble accessing a specific application, or is it your computer login itself?\n*   Are you seeing a specific error message?\n*   What is your device ID (if you are using a company laptop or desktop)?",
+        "tools_used": [],
+        "ticket_id": null,
+        "escalated": false,
+        "error": null
+      }
+    }
+  ]
+}
