@@ -23,18 +23,16 @@ COPY data/ ./data/
 # Runtime configuration
 # ---------------------------------------------------------------------------
 
-# Expose the port uvicorn will listen on
-EXPOSE 8000
+# Cloud Run defaults to port 8080
+ENV PORT=8080
+EXPOSE 8080
 
-# GOOGLE_API_KEY must be provided at runtime via -e flag or docker-compose env.
-# We do NOT bake secrets into the image.
-# Example: docker run -e GOOGLE_API_KEY=your_key_here ...
+# Ensure logs flush immediately to the console
 ENV PYTHONUNBUFFERED=1
 
 # ---------------------------------------------------------------------------
 # Start command
 # ---------------------------------------------------------------------------
-# --host 0.0.0.0  : listen on all interfaces (required inside a container)
-# --port 8000     : match the EXPOSE above
-# No --reload     : reload is for development only
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# Cloud Run injects the $PORT environment variable at runtime.
+# We use 'exec' so uvicorn receives OS signals (SIGTERM) directly for graceful shutdown.
+CMD exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT}
