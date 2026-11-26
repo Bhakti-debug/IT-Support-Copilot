@@ -218,3 +218,45 @@ class TestTeamsWebhook:
         assert response.status_code == 200
         data = response.json()
         assert data.get("status") == "ignored"
+
+
+# ---------------------------------------------------------------------------
+# Upstream Gemini Error Mapping (429 / 503)
+# ---------------------------------------------------------------------------
+
+class TestUpstreamErrors:
+    def test_chat_returns_429_on_gemini_rate_limit(self, client, monkeypatch):
+        """GoogleRateLimitError in run_agent should map to HTTP 429."""
+        from langchain_google_genai.chat_models import GoogleRateLimitError
+
+        async def mock_rate_limited(message: str, thread_id: str, device_id=None):
+            raise GoogleRateLimitError("429 RESOURCE_EXHAUSTED: Free tier quota exceeded")
+
+        monkeypatch.setattr("app.main.run_agent", mock_rate_limited)
+        response = client.post("/chat", json={
+            "thread_id": "err-429",
+            "message": "My VPN is not connecting",
+        })
+        assert response.status_code == 429
+        assert "rate limit" in response.json()["detail"].lower()
+
+    def test_teams_webhook_returns_503_on_gemini_unavailable(self, client, monkeypatch):
+        """ServerError 503 in run_agent should map to HTTP 503 on /webhook/teams too."""
+        from google.genai.errors import ServerError
+
+        async def mock_unavailable(message: str, thread_id: str, device_id=None):
+            raise ServerError(
+                503,
+                {"error": {"code": 503, "message": "Model experiencing high demand", "status": "UNAVAILABLE"}},
+                None,
+            )
+
+        monkeypatch.setattr("app.main.run_agent", mock_unavailable)
+        response = client.post("/webhook/teams", json={
+            "type": "message",
+            "text": "My VPN is not connecting",
+            "from": {"id": "user-123"},
+            "conversation": {"id": "conv-503"},
+        })
+        assert response.status_code == 503
+        assert "unavailable" in response.json()["detail"].lower()

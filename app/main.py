@@ -25,6 +25,12 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
+from google.genai.errors import ServerError
+from langchain_google_genai.chat_models import (
+    GoogleAPIError,
+    GoogleRateLimitError,
+    ModelRateLimitError,
+)
 
 from app import kb as kb_module
 from app.agent import run_agent
@@ -96,6 +102,58 @@ async def generic_exception_handler(request: Request, exc: Exception) -> JSONRes
     )
 
 
+def _raise_agent_http_error(exc: Exception, context: str) -> None:
+    """
+    Log the full exception traceback and map known upstream Gemini rate-limit (429)
+    or temporary unavailability (503) errors to clean HTTP status codes.
+    """
+    logger.exception("model_error: %s — %s", context, exc)
+    msg = str(exc)
+
+    if isinstance(exc, (GoogleRateLimitError, ModelRateLimitError)):
+        raise HTTPException(
+            status_code=429,
+            detail="Upstream Gemini API rate limit exceeded. Please retry shortly.",
+        ) from exc
+
+    if isinstance(exc, ServerError) and (
+        getattr(exc, "code", None) == 503 or "503" in msg or "UNAVAILABLE" in msg
+    ):
+        raise HTTPException(
+            status_code=503,
+            detail="Upstream Gemini model is temporarily unavailable. Please retry shortly.",
+        ) from exc
+
+    if isinstance(exc, GoogleAPIError):
+        if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+            raise HTTPException(
+                status_code=429,
+                detail="Upstream Gemini API rate limit exceeded. Please retry shortly.",
+            ) from exc
+        if "503" in msg or "UNAVAILABLE" in msg:
+            raise HTTPException(
+                status_code=503,
+                detail="Upstream Gemini model is temporarily unavailable. Please retry shortly.",
+            ) from exc
+
+    # String fallback for wrapped or generic exceptions
+    if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+        raise HTTPException(
+            status_code=429,
+            detail="Upstream Gemini API rate limit exceeded. Please retry shortly.",
+        ) from exc
+    if "503" in msg or "UNAVAILABLE" in msg:
+        raise HTTPException(
+            status_code=503,
+            detail="Upstream Gemini model is temporarily unavailable. Please retry shortly.",
+        ) from exc
+
+    raise HTTPException(
+        status_code=500,
+        detail="The AI agent encountered an error. Please try again.",
+    ) from exc
+
+
 # ---------------------------------------------------------------------------
 # GET /health
 # ---------------------------------------------------------------------------
@@ -153,11 +211,7 @@ async def chat(body: ChatRequest) -> ChatResponse:
             device_id=body.device_id,
         )
     except Exception as exc:
-        logger.exception("model_error: Agent failed for thread %s — %s", body.thread_id, exc)
-        raise HTTPException(
-            status_code=500,
-            detail="The AI agent encountered an error. Please try again.",
-        )
+        _raise_agent_http_error(exc, f"Agent failed for thread {body.thread_id}")
 
     return ChatResponse(
         thread_id=body.thread_id,
@@ -202,8 +256,7 @@ async def teams_webhook(activity: TeamsActivity) -> dict:
     try:
         result = await run_agent(message=message, thread_id=thread_id)
     except Exception as exc:
-        logger.exception("model_error: Teams webhook agent failed — %s", exc)
-        raise HTTPException(status_code=500, detail="Agent error on Teams webhook.")
+        _raise_agent_http_error(exc, f"Teams webhook agent failed for thread {thread_id}")
 
     # Build an Adaptive Card to simulate Teams' rich message rendering.
     card = build_adaptive_card(
