@@ -89,7 +89,7 @@ await graph.ainvoke({"messages": [HumanMessage("Still not working")]}, config=co
 
 Each `thread_id` is an isolated conversation. User A and User B have separate memories.
 
-**In production**: replace `MemorySaver` (RAM) with `SqliteSaver` or a Redis-backed checkpointer for persistence across server restarts.
+**In production**: replace `MemorySaver` (RAM) with `PostgresSaver` or a Redis-backed checkpointer (`RedisSaver`) so state persists across server restarts and is shared across multiple Cloud Run / Uvicorn worker instances.
 
 ---
 
@@ -100,12 +100,16 @@ POST /chat  →  async def chat(body: ChatRequest)
                    ↓
               await run_agent(message, thread_id, device_id)
                    ↓
-              await _graph.ainvoke(state, config)
+              graph = _get_graph() → await graph.ainvoke(state, config)
                    ↓
               Gemini API called (network I/O — awaited)
                    ↓
-              Returns ChatResponse JSON
+              Normalize reply content blocks & extract tools_used → ChatResponse JSON
 ```
+
+**Note on `tools_used` & content blocks (`app/agent.py`):**
+- `run_agent()` scans `final_state["messages"]`, which includes prior turns from `MemorySaver`, so `tools_used` is cumulative across the thread rather than per-turn only.
+- `langchain-google-genai` can return `AIMessage.content` as a list of `{"type": "text", "text": "..."}` dicts, so `run_agent()` normalizes list blocks into a plain string before returning `ChatResponse`.
 
 **Why async?**  
 When we `await` the Gemini API call, Python's event loop is free to handle other incoming HTTP requests. This is "non-blocking I/O" — the server stays responsive even while waiting for the LLM.
@@ -118,7 +122,7 @@ When we `await` the Gemini API call, Python's event loop is free to handle other
 
 FAISS = Facebook AI Similarity Search — a library for fast vector search.
 
-**The idea**: each KB article is converted into a "vector" (a list of ~768 numbers) by the Gemini embedding model. Articles about similar topics end up close together in this vector space.
+**The idea**: each KB article is converted into a "vector" (a list of 3072 numbers for `models/gemini-embedding-001`) by the Gemini embedding model. Articles about similar topics end up close together in this vector space.
 
 **At startup** (`build_index()`):
 1. Load all 15 articles from `kb.json`
@@ -186,7 +190,7 @@ A reducer defines how to update a state field when multiple nodes write to it.
 **Q5: What does `MemorySaver` do and what are its limitations?**
 
 `MemorySaver` stores the graph state (message history) in a Python dictionary in RAM, keyed by `thread_id`. It gives the agent conversation memory across turns.  
-Limitations: data is lost on server restart. For production, use `SqliteSaver` or a Redis-backed checkpointer.
+Limitations: data is lost on server restart and not shared across multiple Cloud Run / Uvicorn worker instances. For production, use `PostgresSaver` or a Redis-backed checkpointer (`RedisSaver`).
 
 ---
 
@@ -228,7 +232,7 @@ Pydantic v2 is used for:
 
 1. **Auth**: Add OAuth2 / API keys to protect endpoints.
 2. **Real ticketing**: Replace `tickets.json` with a real ServiceNow or Jira API call.
-3. **Persistent memory**: Replace `MemorySaver` with `SqliteSaver` or Redis.
+3. **Persistent memory**: Replace `MemorySaver` with `PostgresSaver` (Cloud SQL) or `RedisSaver` (Memorystore).
 4. **Persistent vector store**: Replace in-memory FAISS with Pinecone/Weaviate.
 5. **Real Teams bot**: Register a bot with Azure Bot Service and implement the proper Activity Handler.
 6. **Rate limiting**: Add throttling per user/thread to prevent API abuse.
